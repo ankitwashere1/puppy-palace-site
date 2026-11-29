@@ -430,3 +430,10 @@ section{padding:64px 0}
 footer .brand small.loc{color:var(--sun)}
 @media (max-width:860px){.hero-card .where{font-size:1rem}}
 @media (max-width:420px){.hero-card .where{display:block;text-align:center;text-wrap:balance;font-size:1rem;line-height:1.35}.hero-card .where svg{display:inline-block;vertical-align:-3px;margin-right:4px}}
+/* v5: guides */
+.prose ol{margin:0 0 16px 22px;color:var(--ink-soft)}
+.prose ol li{margin-bottom:8px}
+.prose h2 a{color:inherit;text-decoration:none}
+.prose h2 a:hover{color:var(--carpet)}
+.prose .updated{font-size:.88rem;color:var(--ink-soft);margin-top:18px}
+.prose .faq-list details{margin-bottom:8px}
