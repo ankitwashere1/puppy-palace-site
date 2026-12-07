@@ -191,6 +191,54 @@ dict(
   ('Do you need an appointment for a dog nail trim?', 'Not at Puppy Palace. Walk in during open hours.'),
   ('How much is a dog nail trim near me?', 'At Puppy Palace in Woodlawn, $15, or $12 with a wash.'),
  ]),
+dict(
+ slug='guides/how-often-bathe-dog',
+ crumb='How often to bathe a dog',
+ title='How Often Should You Bathe Your Dog? A Guide by Coat Type | Puppy Palace',
+ desc='Most dogs need a bath every 4 to 8 weeks. How often to bathe your dog by coat type, signs it is time, signs of bathing too often, and winter bath tips.',
+ h1='How often should you bathe your dog?',
+ lead='Short answer: most dogs do well with a bath every 4 to 8 weeks, plus an extra one whenever they get dirty or smelly. Curly and long coats usually need baths more often, and short smooth coats can often go longer. If your vet has prescribed a medicated shampoo, follow their schedule instead.',
+ photo='guides/how-often-bathe-dog.webp', alt='A brindle dog standing in a stainless steel wash tub at Puppy Palace',
+ body='''      <h2>A simple guide by coat type</h2>
+      <table>
+        <tr><th>Coat</th><th>Typical bath schedule</th></tr>
+        <tr><td>Short, smooth coat (beagle, boxer, pit bull)</td><td>Every 6 to 8 weeks, or when dirty</td></tr>
+        <tr><td>Double coat (husky, shepherd, golden retriever)</td><td>Every 6 to 8 weeks, with extra brushing in shedding season</td></tr>
+        <tr><td>Curly or long coat (doodle, poodle, shih tzu)</td><td>Every 3 to 6 weeks, with brushing in between to prevent mats</td></tr>
+        <tr><td>Oily coat or skin folds (basset hound, bulldog)</td><td>Every 3 to 4 weeks, wiping folds clean and dry in between</td></tr>
+      </table>
+      <p>These are starting points. Your dog's lifestyle matters as much as the coat. A dog that swims, digs or hikes needs more baths than a dog that naps on the couch.</p>
+
+      <h2>Signs it's time for a bath</h2>
+      <ul>
+        <li>A doggy smell that lingers after a walk</li>
+        <li>A greasy or dull coat</li>
+        <li>Mud, salt or something worse stuck in the fur</li>
+        <li>Lots of loose hair coming out when you pet them</li>
+      </ul>
+
+      <h2>Signs you may be bathing too often</h2>
+      <p>Frequent baths with harsh products can strip the natural oils that protect the skin. Dry, flaky skin, a dull coat or more scratching than usual can mean it's time to space baths out. Use a shampoo made for dogs, never a human one. If the itching or flaking doesn't settle, or you see redness, sores or hair loss, check with your vet.</p>
+
+      <h2>Tips for a better bath</h2>
+      <ol>
+        <li><strong>Brush first.</strong> Loose hair and small tangles come out easier when dry, and shampoo reaches the skin better.</li>
+        <li><strong>Rinse well.</strong> Leftover shampoo is a common cause of itchy skin after a bath.</li>
+        <li><strong>Dry completely.</strong> A damp undercoat can stay wet for hours, which is uncomfortable in cold weather. Make sure your dog is fully dry before a winter walk.</li>
+        <li><strong>Brush between baths.</strong> Regular brushing keeps coats cleaner for longer, so you need fewer baths.</li>
+      </ol>
+
+      <h2>Bathing in winter</h2>
+      <p>Your dog doesn't need to skip baths when it gets cold, but drying matters more. Between baths, rinse paws after salted walks (see our <a href="/guides/winter-paw-care-road-salt/">winter paw care guide</a>).</p>
+
+      <h2>Bath day at Puppy Palace</h2>
+      <p>Do it yourself with a <a href="/self-service-dog-wash/">$20 self-service wash</a>, no appointment needed. The raised tub, shampoo, brushes, towels and professional dryers are included. Prefer to hand it off? <a href="/dog-grooming/">Full-service baths</a> start at $45 by size and are booked online or by calling (443) 348-3964.</p>
+''',
+ faqs=[
+  ('How often should I bathe my dog?', 'Most dogs do well with a bath every 4 to 8 weeks, plus extra baths when they get dirty. Curly and long coats often need baths every 3 to 6 weeks.'),
+  ('Can I bathe my dog every week?', 'Some dogs handle it with a gentle dog shampoo, but frequent baths can dry out the skin. If you think your dog needs weekly baths, ask your vet.'),
+  ('How often should I bathe a puppy?', 'Only when needed, using a gentle shampoo made for dogs. Ask your vet if you are unsure when your puppy is ready for regular baths.'),
+ ]),
 ]
 
 AREAS = [
