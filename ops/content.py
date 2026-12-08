@@ -3,7 +3,7 @@ BOOK = 'https://puppypalacedogwash.portal.gingrapp.com/#/public/login'
 
 FAQ_ALL = [
   ("Do I need an appointment for the self-service dog wash?",
-   "No. The self-service wash is first come first serve. Walk in any time we're open: Tuesday, Wednesday, Friday and Saturday 9 am to 5:30 pm, and Sunday 10 am to 2 pm."),
+   "No. The self-service wash is first come first serve. Walk in any time we're open: Tuesday, Wednesday and Friday 9 am to 5:30 pm, Saturday 9 am to 5 pm, and Sunday 10 am to 2 pm."),
   ("How much is a self-service dog wash?",
    "$20 per wash. That includes the raised tub, shampoo, brushes, combs, towels and a pet-safe dryer."),
   ("Is everything included in the self-service wash?",
@@ -33,7 +33,7 @@ FAQ_ALL = [
   ("Do you groom cats?",
    "No. Puppy Palace is a dog wash and dog grooming shop."),
   ("What are your hours?",
-   "Tuesday, Wednesday, Friday and Saturday 9 am to 5:30 pm. Sunday 10 am to 2 pm. Closed Monday and Thursday."),
+   "Tuesday, Wednesday and Friday 9 am to 5:30 pm, Saturday 9 am to 5 pm. Sunday 10 am to 2 pm. Closed Monday and Thursday."),
   ("Where is Puppy Palace Dog Wash?",
    "1724 Woodlawn Dr, Suite 14, Baltimore, MD 21207, in Woodlawn on the west side of Baltimore County. Parking is right outside."),
   ("Is there a self-service dog wash near Catonsville, Windsor Mill or Randallstown?",
